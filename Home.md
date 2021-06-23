@@ -1,3 +1,3 @@
 Welcome to the better-than-steam wiki!
 
-[MVP Feature List](./feature-list)
+[MVP Feature List](./mvp-feature-list)
