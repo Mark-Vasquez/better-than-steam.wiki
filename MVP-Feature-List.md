@@ -11,7 +11,7 @@
 
 ## 2. General Front Page Interactions
 - Search-bar to find certain games everyone is talking about in the discussion boards
-- Front page shows a list of products along with their image
+- Front page shows a list of product along with their image
 - Each product can be commented on and upvoted/downvoted
 - The products on the page is sorted by popularity/newest
 - Single page with ~20 products
