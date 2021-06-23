@@ -1,4 +1,4 @@
-# MVP List
+# Feature List
 
 "> Steam", a Product Hunt clone, is a website for gamers to discover new games, engage in discussion , and geek out over the latest-trending games.
 
