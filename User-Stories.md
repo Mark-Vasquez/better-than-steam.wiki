@@ -26,6 +26,7 @@
     * I would like to be able to use an easy to find button to delete my account and be redirected to the main page where I can see the most recent posts on the website
   * If I were to go back to the log in page and attempt to sign in using my previous credentials, I would not be able to do so until I signed up again
 ## Create Collection
+
 # Votes
 ## Upvote
 * I would like to show that I am satisfied with a game that is shown on this website
@@ -43,6 +44,7 @@
     * If I have already upvoted this game:
       * I would like the website to remove the upvote
       * I would like the website to remove the game from the list of upvoted games on my user profile page
+
 # Comments
 ## Creating Comments
 * As a logged in user, I would like to be able to post a comment
