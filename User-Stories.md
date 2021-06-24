@@ -20,12 +20,6 @@
 ## Log Out
 * As a logged in user, I would like to be able to log out using an easy to find button on the navigation bar
   * While on any page of the website, I can log out of my account and be redirected to the main page where I can see the most recent posts on the website
-## Delete Account
-* As a registered user, I would like to be able to cancel my registration once I no longer want to have an account
-  * While on my user profile page:
-    * I would like to be able to use an easy to find button to delete my account and be redirected to the main page where I can see the most recent posts on the website
-  * If I were to go back to the log in page and attempt to sign in using my previous credentials, I would not be able to do so until I signed up again
-## Create Collection
 
 # Upvotes
 ## Upvote
@@ -33,7 +27,10 @@
   * While I am on the main page:
     * I would like to be able to click an up-arrow button next to the game to show that I am satisfied
       * I would like the website to remember that I have upvoted the game
-      * I would like the website to add the game to the list of upvoted games on my user profile page
+* I would like to undo an upvote I added for a game that is shown on this website
+  * While I am on the main page:
+    * I would like to be able to click an up-arrow button next to the game to undo the previous upvote
+      * I would like the website to remember that I undid the upvote
 
 # Comments
 ## Creating Comments
