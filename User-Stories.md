@@ -35,7 +35,7 @@
 # Comments
 ## Creating Comments
 * As a logged in user, I would like to be able to post a comment
-  * When I am on the `/game/new-comment` page:
+  * When I am on the `/games` page:
     * I can write and submit a new comment about this game
 ## Reading Comments
 * Whether I am logged in or not, I would like to be able to view comments about the games on the website
@@ -43,16 +43,16 @@
     * I can see the most recently posted comments
 ## Updating Comments
 * As a logged in user, I would like to be able to edit a comment that I have previously posted by clicking an edit button next to the comment
-  * When I am on the `/game/comments` page:
+  * When I am on the `/games` page:
     * I can click the edit button next to the comment to make permanent changes to a comment that I have posted
 ## Deleting Comments
 * As a logged in user, I would like to be able to delete a comment that I have previously posted by clicking a delete button next to the comment
-  * When I am on the `/game/comments` page:
+  * When I am on the `/games` page:
     * I can click the delete button next to the comment to permanently delete a comment that I have posted
 ## Liking Comments
 * As a logged in user, I would like to be able to "like" a comment that I or any other user has posted by clicking a like button next to the comment
-  * When I am on the `/game/comments` page:
+  * When I am on the `/games` page:
     * I can click the like button next to the comment to like any comment
 * As a logged in user, I would like to be able to "unlike" a comment that I or any other user has posted by clicking a like button next to the comment
-  * When I am on the `/game/comments` page:
+  * When I am on the `/games` page:
     * I can click the like button next to the comment to unlike any comment that I have previously liked
