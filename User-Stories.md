@@ -31,10 +31,18 @@
 * I would like to show that I am satisfied with a game that is shown on this website
   * While I am on the main page:
     * I would like to be able to click an up-arrow button next to the game to show that I am satisfied
-       * I would like the website to remember that I have liked the game
+      * I would like the website to remember that I have upvoted the game
+      * I would like the website to add the game to the list of upvoted games on my user profile page
     * If I have already downvoted this game:
       * I would like the website to remove the downvote
 ## Downvote
+* I would like to show that I am dissatisfied with a game that is shown on this website
+  * While I am on the main page:
+    * I would like to be able to click a down-arrow button next to the game to show that I am dissatisfied
+      * I would like the website to remember that I have downvoted the game
+    * If I have already upvoted this game:
+      * I would like the website to remove the upvote
+      * I would like the website to remove the game from the list of upvoted games on my user profile page
 # Comments
 ## Posting Comments
 ## Viewing Comments
