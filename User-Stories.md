@@ -18,10 +18,22 @@
     * I would like the website to tell me which pieces of information were incorrect and why
     * I would like the information I put into the input fields to remain except for my password, so that I don't have to re-enter valid information
 ## Log Out
+* As a logged in user, I would like to be able to log out using an easy to find button on the navigation bar
+  * While on any page of the website, I can log out of my account and be redirected to the main page where I can see the most recent posts on the website
 ## Delete Account
+* As a registered user, I would like to be able to cancel my registration once I no longer want to have an account
+  * While on my user profile page:
+    * I would like to be able to use an easy to find button to delete my account and be redirected to the main page where I can see the most recent posts on the website
+  * If I were to go back to the log in page and attempt to sign in using my previous credentials, I would not be able to do so until I signed up again
 ## Create Collection
 # Votes
 ## Upvote
+* I would like to show that I am satisfied with a game that is shown on this website
+  * While I am on the main page:
+    * I would like to be able to click an up-arrow button next to the game to show that I am satisfied
+       * I would like the website to remember that I have liked the game
+    * If the game has already been downvoted:
+      * 
 ## Downvote
 # Comments
 ## Posting Comments
