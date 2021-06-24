@@ -11,7 +11,6 @@
 - Logged out users are re-directed to the front page with the top right corner indicating to "login/sign-up"
 - Logged out users are able to view comments and games, but cannot interact with comments and gaming content(e.g.: adding to collection)
 
-
 ## 2. General Front Page Interactions
 - Search-bar to find certain games everyone is talking about in the discussion boards
 - Front page shows a list of products along with their image
@@ -19,28 +18,25 @@
 - The products on the page is sorted by popularity/newest
 - Single page with ~20 products
 
-## 3. Games
-- Logged in users can be a game creator
-
-## 4. Comments
+## 3. Comments
 - Logged in users can comment on games
 - Logged in users can like comments
 - Logged in users can edit/delete their comments
 
-## 5. Votes
+## 4. Votes
 - Logged in users can upvote games
 - Logged in users can undo their upvotes
 
-## 6. Collections
+## 5. Collections
 - Logged in users can add games to their "Collections"
 - Logged in users can remove games from their "Collections"
 
-## 7. Advertising a game (for game developers)
+## 6. Advertising a game (for game developers)
 - Must fill out a form with description of game 
 - Game has to be approved by "> Steam" committee, usually takes up to 60 days or more
 - After form is submitted, message will show up indicating a successful submission
 
-## 8. Production README
+## 7. Production README
 - Brief explanation of what the app is and does
 - Link to live site
 - Link to wiki docs
@@ -49,6 +45,6 @@
 - Discussion of both challenges faced and the way the team solved them
 - Code snippets to highlight the best code
 
-## 9. Hosting on Heroku
+## 8. Hosting on Heroku
 
-## 10. Bonus Features
+## 9. Bonus Features
