@@ -32,8 +32,8 @@
   * While I am on the main page:
     * I would like to be able to click an up-arrow button next to the game to show that I am satisfied
        * I would like the website to remember that I have liked the game
-    * If the game has already been downvoted:
-      * 
+    * If I have already downvoted this game:
+      * I would like the website to remove the downvote
 ## Downvote
 # Comments
 ## Posting Comments
