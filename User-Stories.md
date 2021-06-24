@@ -16,6 +16,7 @@
     * Be able to navigate the site while remaining signed in
 ## Log Out
 ## Delete Account
+## Create Collection
 # Votes
 ## Upvote
 ## Downvote
