@@ -14,6 +14,9 @@
     * Be able to enter my username and password on a clearly laid out form
     * Be logged in after a successful completion of the form
     * Be able to navigate the site while remaining signed in
+  * If I input incorrect log in information on the form:
+    * I would like the website to tell me which pieces of information were incorrect and why
+    * I would like the information I put into the input fields to remain except for my password, so that I don't have to re-enter valid information
 ## Log Out
 ## Delete Account
 ## Create Collection
