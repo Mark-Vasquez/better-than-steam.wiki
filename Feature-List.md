@@ -21,6 +21,7 @@
 ## 3. Comments
 - Logged in users can comment on games
 - Logged in users can like comments
+- Logged in users can unlike comments
 - Logged in users can edit/delete their comments
 
 ## 4. Votes
