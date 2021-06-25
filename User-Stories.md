@@ -1,6 +1,6 @@
 # Users
 ## Sign Up
-* I currently don't have an account so I want to fill out the signup form to become a registered user.
+* I currently don't have an account so I want to fill out the signup form to become a registered user
   * On the sign up page, I would like to:
     * Input my username, email, and password in a clearly laid out form
     * Be logged in after I successfully complete the form and sign up
