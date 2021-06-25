@@ -46,7 +46,7 @@ updatedAt      | date/time       | not null
 * `commentId` references `Comments` table
 * Unique Index on `[userId, commentId]`
 
-# `Votes`
+# `Upvotes`
   column name  |    data type    | details
 -------------- | --------------- | -------
 id             | integer         | not null, primary key
