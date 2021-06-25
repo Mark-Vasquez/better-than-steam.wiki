@@ -14,7 +14,10 @@ updatedAt      | date/time       | not null
   column name  |    data type    | details
 -------------- | --------------- | -------
 id             | integer         | not null, primary key
-name           | string          | not null
+title          | string          | not null
+description    | text            | not null
+imageUrl       | string          | 
+creator        | string          | 
 createdAt      | date/time       | not null
 updatedAt      | date/time       | not null
 
