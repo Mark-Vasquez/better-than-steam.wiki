@@ -18,8 +18,8 @@ This logs out a logged-in user and reroutes the user to the '/' page
 
 ## `/`
 This page displays the games with corresponding upvote counts, as well as the buttons for login/signup.
-- `GET /games/:id/votes
-- `POST /games/:id/votes
+- `GET /games/:id/votes`
+- `POST /games/:id/votes`
 
 ## `/games/:id`
 This gives user functionality to select a game on the homepage and upvote/comment
