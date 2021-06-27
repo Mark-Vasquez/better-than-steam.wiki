@@ -10,7 +10,7 @@ This page displays a log in form
 ### Sign up page
 This page displays a signup form
 - `GET /signup`
-- `pst /signup`
+- `POST /signup`
 
 ## `/logout`
 This logs out a logged-in user and reroutes the user to the '/' page
