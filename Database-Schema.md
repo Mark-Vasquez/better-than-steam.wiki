@@ -18,6 +18,7 @@ title          | string          | not null
 description    | text            | not null
 imageUrl       | string          | 
 publisher      | string          | 
+genre          | string          | 
 createdAt      | date/time       | not null
 updatedAt      | date/time       | not null
 
