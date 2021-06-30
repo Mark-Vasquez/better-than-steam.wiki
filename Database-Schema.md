@@ -19,7 +19,7 @@ description    | text            | not null
 imageUrl       | string          | 
 publisher      | string          | 
 genre          | string          | 
-snippet        | string          | 
+snippet        | text            | 
 createdAt      | date/time       | not null
 updatedAt      | date/time       | not null
 
