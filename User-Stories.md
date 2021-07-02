@@ -49,10 +49,3 @@
 * As a logged in user, I would like to be able to delete a comment that I have previously posted by clicking a delete button next to the comment
   * When I am on the `/games` page:
     * I can click the delete button next to the comment to permanently delete a comment that I have posted
-## Liking Comments
-* As a logged in user, I would like to be able to "like" a comment that I or any other user has posted by clicking a like button next to the comment
-  * When I am on the `/games` page:
-    * I can click the like button next to the comment to like any comment
-* As a logged in user, I would like to be able to "unlike" a comment that I or any other user has posted by clicking a like button next to the comment
-  * When I am on the `/games` page:
-    * I can click the like button next to the comment to unlike any comment that I have previously liked
