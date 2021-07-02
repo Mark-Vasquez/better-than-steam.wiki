@@ -1,20 +1,20 @@
 # User-facing routes
 
-## `/login`
+## `/users/login`
 ### Log in page
 This page displays a log in form
-- `GET /login`
-- `POST /login`
+- `GET /users/login`
+- `POST /users/login`
 
-## `/signup`
+## `/users/signup`
 ### Sign up page
 This page displays a signup form
-- `GET /signup`
-- `POST /signup`
+- `GET /users/signup`
+- `POST /users/signup`
 
-## `/logout`
+## `/users/logout`
 This logs out a logged-in user and reroutes the user to the '/' page
-- `POST /logout`
+- `POST /users/logout`
 
 ## `/`
 This page displays the games with corresponding upvote counts, as well as the buttons for login/signup.
@@ -24,8 +24,9 @@ This page displays the games with corresponding upvote counts, as well as the bu
 ## `/games/:id`
 This gives user functionality to select a game on the homepage and upvote/comment
 - `GET /games/:id`
-- `POST /games/:id/comments`
-- `GET /games/:id/comments`
+- `POST /comments`
+- `PUT /comments/:id`
+- `DELETE /comments/:id`
 - `GET /games/:id/votes`
 - `POST /games/:id/votes`
 
